@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-09T05:09:07.411Z",
+  "generated_at": "2026-12-22T08:52:22.289Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -44,6 +44,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-10-09T05:09:06.529Z",
       "last_pushed_at": "2026-10-09T05:09:06.529Z"
+    },
+    "lab:29": {
+      "kind": "lab",
+      "id": "29",
+      "title": "Fine-Tune DistilGPT2 on TinyStories",
+      "difficulty": "hard",
+      "category": "LLM Fine-Tuning",
+      "url": "https://www.deep-ml.com/labs/29",
+      "path": "labs/0029-fine-tune-distilgpt2-on-tinystories",
+      "first_solved_at": "2026-12-22T08:52:20.879Z",
+      "last_pushed_at": "2026-12-22T08:52:20.879Z",
+      "language": "python",
+      "lines": 227
     }
   }
 }

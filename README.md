@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 0 problems · 1 labs · 5 math · 0 intuition
+**7** solved · 0 problems · 1 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2026-10-06 | [solution](math/0024-information-theory-entropy) |
 | [Log-Likelihood Gradients](https://www.deep-ml.com/math-problems/38) | medium | 2026-10-09 | [solution](math/0038-log-likelihood-gradients) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-10-06 | [solution](math/0032-softmax-and-cross-entropy) |
+| [DPO as Closed-Form KL-Constrained RL](https://www.deep-ml.com/math-problems/52) | hard | 2026-12-30 | [solution](math/0052-dpo-as-closed-form-kl-constrained-rl) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-10-06 | [solution](math/0025-kl-divergence) |
 
 ---
